@@ -15,3 +15,7 @@ Restart
 `sudo service apache2 restart` Or
 `sudo /etc/init.d/apache2 restart`
 
+Apache2 Port configuration file location
+
+`/etc/apache2/ports.conf`
+
